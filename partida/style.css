@@ -1,0 +1,63 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'system-ui';
+}
+
+:root {
+    --pink: #C20278;
+    --black: #1f1d1b;
+    --white: #f0f0f0;
+    --green: #00be4f;
+    --blue: #4cbdff;
+    --darkblue: #1553fc;
+}
+main {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--black);
+}
+
+aside {
+    background-color: var(--pink);
+    height: 100%;
+    width: 30vw;
+    color: var(--white);
+    font-size: 1.5em;
+    padding: 3rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    & button {
+        border: none;
+        width: 100%;
+        padding: 10px 15px;
+        border-radius: 20px;
+        background-color: var(--darkblue);
+        font: bolder 2em 'system-ui';
+        color: var(--white);
+        cursor: pointer;
+    }
+}
+section {
+    width: 70vw;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 75px;
+    padding: 2rem;
+    max-width: 1400px;
+}
+.card {
+    width: 100%;
+    height: 80%;
+    background-color: var(--pink);
+    border: 5px solid var(--white);
+    border-radius: 20px;
+}
