@@ -1,0 +1,84 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'system-ui';
+}
+:root {
+    --pink: #C20278;
+    --black: #1f1d1b;
+    --white: #f0f0f0;
+    --green: #00be4f;
+    --blue: #4cbdff;
+    --darkblue: #1553fc;
+}
+main {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--pink);
+}
+.form-container {
+    height: 550px;
+    width: 550px;
+    background-color: var(--black);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 20px;
+    color: var(--white);
+    padding: 25px 50px;
+    
+}
+.form-container input {
+    border: none;
+    background-color: transparent;
+    border-bottom: 1px solid var(--pink);
+    padding: 2px;
+    font-size: 1.5rem;
+    color: var(--white);
+    text-align: center;
+
+    &::placeholder {  color: var(--white);  }
+}
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    row-gap: 20px;
+}
+.form-container button {
+    background-color: var(--pink);
+    border: none;
+    padding: 5px;
+    font-size: 1.5rem;
+    color: var(--white);
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.form-container form > button:disabled {
+    background-color: #aaa;
+}
+.form-container label {
+    background-color: var(--pink);
+    padding: 5px;
+    border-radius: 10px 10px 0 0;
+    font-size: 1.5em;
+}
+.form-container .watch {
+    row-gap: 0px;
+}
+.code {
+    display: flex;
+    & button {
+        width: 100%;
+        border-radius: 0;    
+    }
+    & button i {
+        font-size: 2em;
+    }
+}
